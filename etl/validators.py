@@ -1,0 +1,1 @@
+validate_primary_key(df, column_name)
