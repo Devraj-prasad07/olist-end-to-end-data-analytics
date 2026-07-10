@@ -136,13 +136,13 @@ python etl/main.py
 
 ### Executive Dashboard
 
-![Executive Dashboard](olist-ecommerce-sales-dashboard\Screenshots\Olist_Ecommerce_Executive_Dashboard.jpg)
+![Executive Dashboard](olist-ecommerce-sales-dashboard/Screenshots/Olist_Ecommerce_Executive_Dashboard.jpg)
 
 **Features:** Total Revenue · Total Orders · Average Order Value · Total Customers · Revenue Trend · Revenue by State · Revenue by Product Category · Revenue by Payment Type · Key Business Insights
 
 ### Sales Analysis
 
-![Sales Analysis](olist-ecommerce-sales-dashboard\Screenshots\Olist_Ecommerce_Sales_Dashboard.jpg)
+![Sales Analysis](olist-ecommerce-sales-dashboard/Screenshots/Olist_Ecommerce_Sales_Dashboard.jpg)
 
 **Features:** Monthly Revenue Trend · Revenue Contribution by State · Revenue Contribution by Customer City · Orders by Day of Week · Top Product Categories · Top Sellers · Sales KPIs
 
